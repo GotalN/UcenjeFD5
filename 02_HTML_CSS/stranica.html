@@ -1,135 +1,21 @@
 <!DOCTYPE html>
-<html lang="hr">
+<html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Učenje HTML5 jezika — Osnovni vodič</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
+
 <body>
-  <header>
-    <h1>Učenje HTML5 jezika</h1>
-    <p>Jednostavna i valjana HTML5 stranica bez CSS oblikovanja.</p>
-    <nav aria-label="Glavna navigacija">
-      <ul>
-        <li><a href="#uvod">Uvod</a></li>
-        <li><a href="#semantika">Semantički elementi</a></li>
-        <li><a href="#tablice-i-popisi">Popisi i tablice</a></li>
-        <li><a href="#obrazac">Kratka provjera</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section id="uvod">
-      <h2>Što je HTML5?</h2>
-      <p>
-        <strong>HTML5</strong> (<em>HyperText Markup Language</em>) označni je jezik za strukturiranje
-        i prikaz sadržaja na webu. Sam HTML definira značenje i hijerarhiju sadržaja, dok se
-        izgled prepušta CSS-u, a interaktivnost JavaScriptu.
-      </p>
-      <p>Svaki valjani HTML5 dokument započinje deklaracijom tipa dokumenta i korijenskim elementom:</p>
-      <pre><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="hr"&gt;
-  &lt;head&gt;
-    &lt;meta charset="utf-8"&gt;
-    &lt;title&gt;Naslov stranice&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;p&gt;Pozdrav, svijete!&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;</code></pre>
-    </section>
-
-    <section id="semantika">
-      <h2>Semantički elementi</h2>
-      <p>
-        Umjesto da sve dijelove stranice označavate generičkim elementima, HTML5 nudi elemente
-        koji jasno opisuju ulogu pojedinog dijela dokumenta:
-      </p>
-      <article>
-        <h3>Zaglavlje i podnožje</h3>
-        <p>
-          Element <code>&lt;header&gt;</code> sadrži uvodni sadržaj ili navigaciju, dok
-          <code>&lt;footer&gt;</code> označava podnožje stranice ili sekcije.
-        </p>
-      </article>
-      <article>
-        <h3>Glavni sadržaj i članci</h3>
-        <p>
-          Element <code>&lt;main&gt;</code> obuhvaća glavni sadržaj dokumenta,
-          <code>&lt;section&gt;</code> grupirа tematske cjeline, a <code>&lt;article&gt;</code>
-          predstavlja samostalnu cjelinu.
-        </p>
-      </article>
-      <aside>
-        <h3>Savjet za učenje</h3>
-        <p>
-          Redovito provjeravajte svoj kôd na službenom W3C validatoru kako biste na vrijeme
-          uočili zatvaranje oznaka, ugniježđivanje i obavezne atribute.
-        </p>
-      </aside>
-    </section>
-
-    <section id="tablice-i-popisi">
-      <h2>Popisi i tablice</h2>
-      <h3>Koraci učenja</h3>
-      <ol>
-        <li>Naučite osnovnu strukturu HTML5 dokumenta.</li>
-        <li>Savladajte naslove, odlomke, poveznice i slike.</li>
-        <li>Koristite semantičke oznake, popise, tablice i obrasce.</li>
-      </ol>
-
-      <h3>Česte HTML oznake</h3>
-      <table>
-        <caption>Pregled osnovnih HTML elemenata</caption>
-        <thead>
-          <tr>
-            <th scope="col">Oznaka</th>
-            <th scope="col">Namjena</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>&lt;a&gt;</code></td>
-            <td>Stvaranje hiperveza na druge stranice ili sekcije</td>
-          </tr>
-          <tr>
-            <td><code>&lt;ul&gt;</code> i <code>&lt;li&gt;</code></td>
-            <td>Neuređeni popis i stavke popisa</td>
-          </tr>
-          <tr>
-            <td><code>&lt;table&gt;</code></td>
-            <td>Prikaz tabličnih podataka u redovima i stupcima</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="obrazac">
-      <h2>Kratka provjera znanja</h2>
-      <form action="#" method="get">
-        <fieldset>
-          <legend>Odaberite tvrdnju koja vrijedi za HTML5</legend>
-          <p>
-            <input type="radio" id="odg1" name="pitanje" value="a">
-            <label for="odg1">HTML5 je programski jezik za baze podataka.</label>
-          </p>
-          <p>
-            <input type="radio" id="odg2" name="pitanje" value="b">
-            <label for="odg2">HTML5 definira strukturu i značenje web sadržaja.</label>
-          </p>
-          <p>
-            <input type="radio" id="odg3" name="pitanje" value="c">
-            <label for="odg3">HTML5 ne podržava tablice ni obrasce.</label>
-          </p>
-          <button type="submit">Pošalji odgovor</button>
-        </fieldset>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    <p>Materijal za učenje HTML5 osnova. Bez CSS stilova.</p>
-  </footer>
+    <div>
+        <ul>
+            <li title="Naj in grad">Osijek</li>
+            <li>Petrijevci</li>
+            <li>Donji Miholjac</li>
+            <li title="Moje mjesto">Beli Manastir</li>
+        </ul>
+    </div>
 </body>
+
 </html>
